@@ -1,0 +1,271 @@
+#WARNING 1.15 CODE IS UNSTABLE, ACTIVATING MULTIPLE BUFFS IN RAPID SCUCCESION OFTEN BREAKS RUSTED WARFARE SETSTAT CODE
+
+[core] 
+shieldRegen=0
+shieldRenderRadius:0
+
+[graphics]
+showQueueBar: false
+
+[hiddenAction_t1damageupgrade]
+#FIRST DMG UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T1BugDamageUp') and not self.globalTeamTags(includes='T2BugDamageUp') and not self.hasTags(includes="T1DmgUp")
+setUnitStats: shootDamageMultiplier=1.2
+temporarilyAddTags: T1DmgUp
+
+
+[hiddenAction_t2damageupgrade]
+autoTrigger: if self.globalTeamTags(includes='T2BugDamageUp') and not self.globalTeamTags(includes='T3BugDamageUp') and not self.hasTags(includes="T2DmgUp")
+setUnitStats: shootDamageMultiplier=1.4
+temporarilyAddTags: T2DmgUp
+
+[hiddenAction_t3damageupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugDamageUp') and not self.globalTeamTags(includes='T4BugDamageUp') and not self.hasTags(includes="T3DmgUp")
+setUnitStats: shootDamageMultiplier=1.6
+temporarilyAddTags: T3DmgUp
+
+[hiddenAction_t4damageupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugDamageUp') and not self.globalTeamTags(includes='T4BugDamageUp') and not self.hasTags(includes="T4DmgUp")
+setUnitStats: shootDamageMultiplier=1.8
+temporarilyAddTags: T4DmgUp
+
+[hiddenAction_t5damageupgrade]
+autoTrigger: if self.globalTeamTags(includes='T5BugDamageUp') and not self.hasTags(includes="T5DmgUp")
+setUnitStats: shootDamageMultiplier=2
+temporarilyAddTags: T5DmgUp
+
+
+######################################################################
+
+
+[hiddenAction_t1healthupgrade]
+#FIRST Health UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T1BugHealthUp') and not self.globalTeamTags(includes='T2BugHealthUp') and not self.hasTags(includes="T1HpUp")
+setUnitStats: maxHp=${core.maxHp+50}, hp+=70
+temporarilyAddTags: T1HpUp
+
+
+[hiddenAction_t2healthupgrade]
+autoTrigger: if self.globalTeamTags(includes='T2BugHealthUp') and not self.globalTeamTags(includes='T3BugHealthUp') and not self.hasTags(includes="T2HpUp")
+setUnitStats: maxHp=${core.maxHp+100}, hp+=150
+temporarilyAddTags: T2HpUp
+
+
+[hiddenAction_t3healthupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugHealthUp') and not self.globalTeamTags(includes='T4BugHealthUp') and not self.hasTags(includes="T3HpUp")
+setUnitStats: maxHp=${core.maxHp+150}, hp+=240
+temporarilyAddTags: T3HpUp
+
+
+[hiddenAction_t4healthupgrade]
+autoTrigger: if self.globalTeamTags(includes='T4BugHealthUp') and not self.globalTeamTags(includes='T5BugHealthUp') and not self.hasTags(includes="T4HpUp")
+setUnitStats: maxHp=${core.maxHp+200}, hp+=240
+temporarilyAddTags: T4HpUp
+
+
+[hiddenAction_t5healthupgrade]
+autoTrigger: if self.globalTeamTags(includes='T5BugHealthUp') and not self.hasTags(includes="T5HpUp")
+setUnitStats: maxHp=${core.maxHp+250}, hp+=300
+temporarilyAddTags: T5HpUp
+
+
+######################################################################
+
+
+[hiddenAction_t1speedupgrade]
+#FIRST Speed UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T1BugspeedUp') and not self.globalTeamTags(includes='T2BugspeedUp') and not self.hasTags(includes="T1SpdUp") 
+setUnitStats: moveSpeed=${movement.moveSpeed+0.1}
+temporarilyAddTags: T1SpdUp
+
+
+[hiddenAction_t2speedupgrade]
+autoTrigger: if self.globalTeamTags(includes='T2BugspeedUp') and not self.globalTeamTags(includes='T3BugspeedUp') and not self.hasTags(includes="T2SpdUp")
+setUnitStats: moveSpeed=${movement.moveSpeed+0.2}
+temporarilyAddTags: T2SpdUp
+
+
+[hiddenAction_t3speedupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugspeedUp') and not self.globalTeamTags(includes='T4BugspeedUp') and not self.hasTags(includes="T3SpdUp") 
+setUnitStats: moveSpeed=${movement.moveSpeed+0.3}
+temporarilyAddTags: T3SpdUp
+
+
+[hiddenAction_t4speedupgrade]
+autoTrigger: if self.globalTeamTags(includes='T4BugspeedUp') and not self.globalTeamTags(includes='T5BugspeedUp') and not self.hasTags(includes="T4SpdUp") 
+setUnitStats: moveSpeed=${movement.moveSpeed+0.4}
+temporarilyAddTags: T4SpdUp
+
+
+[hiddenAction_t5speedupgrade]
+autoTrigger: if self.globalTeamTags(includes='T5BugspeedUp') and not self.hasTags(includes="T5SpdUp") 
+setUnitStats: moveSpeed=${movement.moveSpeed+0.5}
+temporarilyAddTags: T5SpdUp
+
+
+#######################################################################
+
+
+[hiddenAction_t1armourupgrade]
+#FIRST Armour UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T1BugarmourUp') and not self.globalTeamTags(includes='T2BugarmourUp') and not self.hasTags(includes="T1ArmUp") 
+setUnitStats: armour=+1
+temporarilyAddTags: T1ArmUp
+
+
+[hiddenAction_t2armourupgrade]
+autoTrigger: if self.globalTeamTags(includes='T2BugarmourUp') and not self.globalTeamTags(includes='T3BugarmourUp') and not self.hasTags(includes="T2ArmUp")
+setUnitStats: armour=+1
+temporarilyAddTags: T2ArmUp
+
+
+[hiddenAction_t3armourupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugarmourUp') and not self.globalTeamTags(includes='T4BugarmourUp') and not self.hasTags(includes="T3ArmUp")
+setUnitStats: armour=+1
+temporarilyAddTags: T3ArmUp
+
+
+[hiddenAction_t4armourupgrade]
+autoTrigger: if self.globalTeamTags(includes='T4BugarmourUp') and not self.globalTeamTags(includes='T5BugarmourUp') and not self.hasTags(includes="T4ArmUp")
+setUnitStats: armour=+1
+temporarilyAddTags: T4ArmUp
+
+
+[hiddenAction_t5armourupgrade]
+#FIRST Armour UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T5BugarmourUp') and not self.hasTags(includes="T5ArmUp")
+setUnitStats: armour=+1
+temporarilyAddTags: T5ArmUp
+
+
+
+########################################################################
+
+
+[hiddenAction_t1rangeupgrade]
+#FIRST Range UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T1BugrangeUp') and not self.globalTeamTags(includes='T2BugrangeUp') and not self.hasTags(includes="T1RngUp")
+setUnitStats: maxAttackRange=${attack.maxAttackRange+2}
+temporarilyAddTags: T1RngUp
+
+
+[hiddenAction_t2rangeupgrade]
+autoTrigger: if self.globalTeamTags(includes='T2BugrangeUp') and not self.globalTeamTags(includes='T3BugrangeUp') and not self.hasTags(includes="T2RngUp")
+setUnitStats: maxAttackRange=${attack.maxAttackRange+3}
+temporarilyAddTags: T2RngUp
+
+
+[hiddenAction_t3rangeupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugrangeUp') and not self.globalTeamTags(includes='T4BugrangeUp') and not self.hasTags(includes="T3RngUp")
+setUnitStats: maxAttackRange=${attack.maxAttackRange+3}
+temporarilyAddTags: T3RngUp
+
+
+[hiddenAction_t4rangeupgrade]
+autoTrigger: if self.globalTeamTags(includes='T4BugrangeUp') and not self.globalTeamTags(includes='T5BugrangeUp') and not self.hasTags(includes="T4RngUp")
+setUnitStats: maxAttackRange=${attack.maxAttackRange+3}
+temporarilyAddTags: T4RngUp
+
+
+[hiddenAction_t5rangeupgrade]
+autoTrigger: if self.globalTeamTags(includes='T5BugrangeUp') and not self.hasTags(includes="T5RngUp")
+setUnitStats: maxAttackRange=${attack.maxAttackRange+5}
+temporarilyAddTags: T5RngUp
+
+
+########################################################################
+
+
+[hiddenAction_t1Exoupgrade]
+#FIRST Exo UPGRADE IMPROVEMENT
+autoTrigger: if self.globalTeamTags(includes='T1BugshieldUp') and not self.globalTeamTags(includes='T2BugshieldUp') and not self.hasTags(includes="T1ExoUp")
+setUnitStats: maxShield=+60, shield+=60
+temporarilyAddTags: T1ExoUp
+
+
+[hiddenAction_t2Exoupgrade]
+autoTrigger: if self.globalTeamTags(includes='T2BugshieldUp') and not self.globalTeamTags(includes='T3BugshieldUp') and not self.hasTags(includes="T2ExoUp")
+setUnitStats: maxShield=+80, shield+=120
+temporarilyAddTags: T2ExoUp
+
+
+[hiddenAction_t3Exoupgrade]
+autoTrigger: if self.globalTeamTags(includes='T3BugshieldUp') and not self.globalTeamTags(includes='T4BugshieldUp') and not self.hasTags(includes="T3ExoUp")
+setUnitStats: maxShield=+140, shield+=140
+temporarilyAddTags: T3ExoUp
+
+
+[hiddenAction_t4Exoupgrade]
+autoTrigger: if self.globalTeamTags(includes='T4BugshieldUp') and not self.globalTeamTags(includes='T5BugshieldUp') and not self.hasTags(includes="T4ExoUp")
+setUnitStats: maxShield=+140, shield+=140
+temporarilyAddTags: T4ExoUp
+
+
+[hiddenAction_t5Exoupgrade]
+autoTrigger: if self.globalTeamTags(includes='T5BugshieldUp') and not self.hasTags(includes="T5ExoUp")
+setUnitStats: maxShield=+140, shield+=140
+temporarilyAddTags: T5ExoUp
+#######################################################################
+#
+#
+#
+#
+#
+#
+#
+#
+#
+
+####################SPORE BUFF SECTION######################################
+
+[hiddenAction_SmogOmniBoost]
+autoTrigger: if numberOfUnitsInTeam(withTag='omnispore', withinRange=350, greaterThan=0) and not self.hasFlag(id=19)
+setUnitStats: maxHp+=60, maxAttackRange+=0, armour+=0, shootDamageMultiplier+=0.3, moveSpeed+=0.25, hp+=60
+addResources: setFlag=19,  
+
+
+[hiddenAction_Omnidebuff]
+autoTrigger: if numberOfUnitsInTeam(withTag="omnispore", withinRange=350, lessThan=1) and self.hasFlag(id=19)
+setUnitStats: maxHp-=60, maxAttackRange-=0, armour-=0, shootDamageMultiplier-=0.3, moveSpeed-=0.25, hp-=60
+addResources: unsetFlag=19 
+
+##################################END  OF SPORE BUFFS###################################################
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#######################################################################
+
+[hiddenAction_princessBuff]
+autoTrigger: if numberOfUnitsInTeam(withTag='princes', withinRange=250, greaterThan=0) and not self.hasFlag(id=20)
+setUnitStats: maxHp+=20, armour+=1, moveSpeed+=0.1, hp+=20
+addResources: setFlag=20  
+
+[hiddenAction_princesdebuff]
+autoTrigger: if numberOfUnitsInTeam(withTag="princes", withinRange=250, lessThan=1) and self.hasFlag(id=20)
+setUnitStats: maxHp-=20,  armour-=1, moveSpeed-=0.1, hp-=20
+addResources: unsetFlag=20
+
+#####################################
+
+[hiddenAction_princeBuff]
+autoTrigger: if numberOfUnitsInTeam(withTag='prince', withinRange=250, greaterThan=0) and not self.hasFlag(id=21)
+setUnitStats: maxAttackRange+=1, shootDamageMultiplier+=0.2, moveSpeed+=0.1
+addResources: setFlag=21  
+
+[hiddenAction_princessdebuff]
+autoTrigger: if numberOfUnitsInTeam(withTag="prince", withinRange=250, lessThan=1) and self.hasFlag(id=21)
+setUnitStats: maxAttackRange-=1, shootDamageMultiplier-=0.2, moveSpeed-=0.1
+addResources: unsetFlag=21
+
