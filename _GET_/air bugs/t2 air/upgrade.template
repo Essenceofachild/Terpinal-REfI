@@ -28,7 +28,7 @@ setUnitMemory: tier=3
 temporarilyAddTags: T3DmgUp
 
 [hiddenAction_t4damageupgrade]
-autoTrigger: if self.globalTeamTags(includes='T3BugDamageUp') and not self.globalTeamTags(includes='T4BugDamageUp') and not self.hasTags(includes="T4DmgUp")
+autoTrigger: if self.globalTeamTags(includes='T4BugDamageUp') and not self.globalTeamTags(includes='T5BugDamageUp') and not self.hasTags(includes="T4DmgUp")
 setUnitStats: shootDamageMultiplier=1.8
 setUnitMemory: tier=4
 temporarilyAddTags: T4DmgUp
